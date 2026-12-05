@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mr-cycle"
+version = "0.1.0"
+description = "Local trading assistant grounded in a personal playbook of market cycles."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy",
+    "scipy",
+    "scikit-learn",
+    "matplotlib",
+    "ollama",
+]
+
+[tool.setuptools]
+py-modules = ["rag_memory"]

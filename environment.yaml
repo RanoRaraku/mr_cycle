@@ -1,0 +1,11 @@
+name: mr_cycle
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - ollama-python
+  - numpy
+  - scipy
+  - scikit-learn
+  - matplotlib
+  

@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+
+# Playbook vectors written by rag_memory.py
+rag_memory/*.npy
+rag_memory/*.json
+
+# Downloaded market data and any local copies of the vector store
+data/**/*.npy
+data/**/*.json
+data/**/*.csv
